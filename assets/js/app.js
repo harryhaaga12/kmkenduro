@@ -332,6 +332,9 @@
     const p = el('p', '', 'Spara denna hemliga redigeringskod. Med den kan du ändra eller ta bort din anmälan. Koden visas bara en gång:');
     p.appendChild(el('code', '', kod));
     box.appendChild(p);
+    const p2 = el('p', '', 'Anmälnings-ID (för "Ändra/ta bort min anmälan" i formuläret):');
+    p2.appendChild(el('code', '', id));
+    box.appendChild(p2);
     const rad = el('div', 'knapp-rad');
     const kopiera = el('button', 'btn btn-outline', 'Kopiera redigeringslänk');
     kopiera.type = 'button';
