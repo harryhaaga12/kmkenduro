@@ -50,12 +50,22 @@ function sheet() {
   return sh;
 }
 
+function cell(k, v) {
+  if (v === null || v === undefined || v === '') return '';
+  if (Object.prototype.toString.call(v) === '[object Date]' && !isNaN(v)) {
+    if (k === 'datum') return Utilities.formatDate(v, Session.getScriptTimeZone(), 'yyyy-MM-dd');
+    if (k === 'starttid' || k === 'sluttid') return Utilities.formatDate(v, Session.getScriptTimeZone(), 'HH:mm');
+    return Utilities.formatDate(v, Session.getScriptTimeZone(), 'yyyy-MM-dd HH:mm:ss');
+  }
+  return String(v).trim();
+}
+
 function rader(sh) {
   const sista = sh.getLastRow();
   if (sista < 2) return [];
   return sh.getRange(2, 1, sista - 1, KOLUMNER.length).getValues().map((v) => {
     const o = {};
-    KOLUMNER.forEach((k, i) => { o[k] = String(v[i] == null ? '' : v[i]); });
+    KOLUMNER.forEach((k, i) => { o[k] = cell(k, v[i]); });
     return o;
   });
 }

@@ -142,16 +142,30 @@
     return data;
   }
 
+  function normaliseraDatum(v) {
+    if (!v) return v;
+    const s = String(v).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+    const d = new Date(s);
+    if (!isNaN(d)) return datumStr(d.getFullYear(), d.getMonth(), d.getDate());
+    const m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
+    return m ? m[0] : s;
+  }
+
+  function normaliseraHost(h) {
+    return { ...h, datum: normaliseraDatum(h.datum), starttid: String(h.starttid || '').trim(), sluttid: String(h.sluttid || '').trim(), namn: String(h.namn || '').trim() };
+  }
+
   async function hamtaHostar() {
     if (!state.apiUrl) {
-      state.hosts = demoLasta().map(({ kod_hash, ...rest }) => rest);
+      state.hosts = demoLasta().map(({ kod_hash, ...rest }) => normaliseraHost(rest));
       return;
     }
     const res = await fetch(state.apiUrl, { cache: 'no-store' });
     if (!res.ok) throw new Error('Kunde inte hämta kalendern.');
     const data = await res.json();
     if (!data.ok) throw new Error(data.error || 'Kunde inte hämta kalendern.');
-    state.hosts = data.events || [];
+    state.hosts = (data.events || []).map(normaliseraHost);
   }
 
   async function skapaAnmalan(falt) {
