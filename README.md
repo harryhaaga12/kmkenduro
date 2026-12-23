@@ -67,3 +67,13 @@ tolkas som träningsvärd under hela den dagens öppettider. Rader med flera per
 samma cell har delats upp (t.ex. "Harry Haaga 10-12 Tobbe 12-14" blir två poster).
 Granska och redigera innan du lägger dem i det nya
 Google Sheets. Startdatum för veckorna antas vara måndagen i vecka 1 (2026-01-05).
+
+## Skapa det nya Google Sheets
+
+1. Öppna <https://docs.google.com/spreadsheets> och välj **Blank**.
+2. Byta namnet av första fliken till **`Anmalningar`**.
+3. Rad 1 ska vara: `id | namn | datum | starttid | sluttid | kod_hash | skapad | uppdaterad`
+4. Klistra in innehållet i [`assets/data/import-traningsvard_full.csv`](assets/data/import-traningsvard_full.csv) (raderna med importerade träningsvärd; `id`, `kod_hash`, `skapad` och `uppdaterad` är tomma för dessa rader).
+5. Sedan koppla Apps Script enligt avsnittet "Koppla på kalendern" (skapa rader med id/kod via formuläret).
+
+Notera: jag kan inte skapa Google Sheets från den här miljön (ingen inloggning till Google), så skapandet görs i webbläsaren. Allt övrigt är på plats.
