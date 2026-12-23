@@ -62,9 +62,8 @@ Utan extern datatjänst körs sidan i **demoläge**: anmälningar som träningsv
 En bestående konvertering från det gamla Google Sheets:et finns i
 `assets/data/import-traningsvard.csv` (kolumner: `datum`, `namn`, `starttid`, `sluttid`).
 
-Områden som inte kunde konverteras (inga tider eller osäkra format) är medvetna:
-`Per Skygebjerg`, `Pierre Brage`, `Robert Hansson` (vid flera veckor), `Daniel Aronsson`.
-Rader med flera personer i samma cell (t.ex. "Harry Haaga 10-12 Tobbe 12-14",
-"Fredrik B 10-11, Mikael S 11-13", "Magnus 16-18.30 Susann B 18.30-20:00") har
-endast första personen spelade in – granska och redigera innan du lägger dem i det nya
+Rader som saknade tider (t.ex. `Per Skygebjerg`, `Pierre Brage`, `Daniel Aronsson`)
+tolkas som träningsvärd under hela den dagens öppettider. Rader med flera personer i
+samma cell har delats upp (t.ex. "Harry Haaga 10-12 Tobbe 12-14" blir två poster).
+Granska och redigera innan du lägger dem i det nya
 Google Sheets. Startdatum för veckorna antas vara måndagen i vecka 1 (2026-01-05).
