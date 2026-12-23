@@ -3,6 +3,7 @@ datum,namn,starttid,sluttid
 2026-02-01,Harry Haaga,10:00,12:00
 2026-02-22,Morten Schanner,10:00,12:00
 2026-03-01,F Broden,10:00,12:30
+2026-03-08,Per Skygebjerg,10:00,15:00
 2026-03-15,Fredrik Broden,10:00,12:00
 2026-03-18,Anton Bernhardsson,16:00,17:30
 2026-03-29,Magnus Svensson,10:00,12:30
@@ -25,23 +26,26 @@ datum,namn,starttid,sluttid
 2026-05-27,Joakim Gross,17:00,19:00
 2026-05-31,Fredrik Broden,10:00,12:00
 2026-06-02,Robert Hansson,16:00,20:00
+2026-06-02,Demodag Mx Supply,16:00,20:00
 2026-06-03,Per Nordqvist,17:00,18:30
 2026-06-07,Joakim Gross,10:00,14:00
 2026-06-09,Per Nordqvist,17:00,18:30
 2026-06-17,Morten Schanner,17:00,19:00
 2026-06-21,Joakim Gross,10:00,14:00
 2026-06-23,Peter Ebbesson kl,16:00,17:30
-2026-06-24,XJonas Milefors,16:00,18:00
+2026-06-24,Jonas Milefors,16:00,18:00
 2026-06-30,Håkan Alenfors,16:00,20:00
 2026-07-01,Anton Bernhardsson,16:00,18:00
 2026-07-07,Anton Bernhardsson,17:00,18:30
 2026-07-12,Harry Haaga,10:00,12:00
 2026-07-14,Håkan Alenfors,16:00,18:00
 2026-07-15,Magnus,16:00,18:30
+2026-07-15,Susann B,18:30,20:00
 2026-07-19,Morten Schanner,10:00,13:00
 2026-07-21,Håkan Alenfors,16:00,18:00
 2026-07-26,Pierre Brage,10:00,12:00
 2026-07-28,Håkan Alenfors,16:00,18:30
+2026-07-29,Pierre Brage,16:00,20:00
 2026-08-04,Håkan Alenfors,16:00,18:30
 2026-08-05,Joakim Gross,16:00,18:30
 2026-08-09,Tobias Pervik,10:30,12:00
@@ -51,9 +55,13 @@ datum,namn,starttid,sluttid
 2026-08-25,Håkan Alenfors,16:00,18:30
 2026-08-26,Daniel Aronsson,16:45,18:30
 2026-08-30,Fredrik B,10:00,11:00
+2026-08-30,Mikael S,11:00,13:00
+2026-09-01,Robert Hansson,16:00,20:00
+2026-09-02,Robert Hansson,16:00,20:00
 2026-09-06,Pierre Brage,10:00,13:00
 2026-09-08,Håkan Alenfors,16:00,18:00
 2026-09-15,Pierre Brage,17:00,19:00
+2026-09-16,Robert Hansson,16:00,20:00
 2026-09-29,Fredrik Byström,16:00,19:00
 2026-10-04,Viktor Palmqvist Berndtsson,10:00,12:00
 2026-10-13,Håkan Alenfors,16:00,18:00
@@ -61,6 +69,7 @@ datum,namn,starttid,sluttid
 2026-10-25,Joakim Gross,10:00,13:00
 2026-10-27,Per Nordqvist,16:30,18:00
 2026-11-01,Simon Sandegren,10:00,12:00
+2026-11-04,Daniel Aronsson,16:00,20:00
 2026-11-08,Johan Fredriksson,10:00,12:00
 2026-11-15,Håkan A.,10:30,13:00
 2026-11-29,Christoffer Ericsson,10:00,13:00
@@ -68,3 +77,4 @@ datum,namn,starttid,sluttid
 2026-12-13,Simon Sandegren,10:00,12:30
 2026-12-15,Henrik Klövmark,16:30,18:00
 2026-12-27,Joakim Gross,10:00,13:00
+2027-01-03,Annandagsracet,10:00,15:00
