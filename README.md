@@ -56,3 +56,15 @@ Utan extern datatjänst körs sidan i **demoläge**: anmälningar som träningsv
 - Ingen build, inga beroenden, inga cookies eller spårning.
 - Progressiv förbättring: all statisk information är läsbar även utan JavaScript.
 - Kalender: månadsvy med tydlig markering **"Stängd – ingen träningsvärd uppsatt"** när ingen värd är anmäld, röda dagar, tillfälligt öppet efter sektionsbeslut och kommande tävlingar.
+
+## Import av gamla veckoscheman (valfritt)
+
+En bestående konvertering från det gamla Google Sheets:et finns i
+`assets/data/import-traningsvard.csv` (kolumner: `datum`, `namn`, `starttid`, `sluttid`).
+
+Områden som inte kunde konverteras (inga tider eller osäkra format) är medvetna:
+`Per Skygebjerg`, `Pierre Brage`, `Robert Hansson` (vid flera veckor), `Daniel Aronsson`.
+Rader med flera personer i samma cell (t.ex. "Harry Haaga 10-12 Tobbe 12-14",
+"Fredrik B 10-11, Mikael S 11-13", "Magnus 16-18.30 Susann B 18.30-20:00") har
+endast första personen spelade in – granska och redigera innan du lägger dem i det nya
+Google Sheets. Startdatum för veckorna antas vara måndagen i vecka 1 (2026-01-05).
