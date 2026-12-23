@@ -38,6 +38,7 @@ Källa: uppgifter från klubben (detaljerade regler nedan) samt `kortedalamotork
 
 **Krav för att köra och säkerhet**
 - Medlemskap i **någon klubb** samt **licens hos Svemo** krävs. Utan klubb/licens finns **ProvaPÅlicens** att köpa på Svemo: `https://www.provapasvemo.se/`
+Alla utövare behöver också köpa licens i **GoBraap** – se Svemo-info: `https://svemo.se/nyheter/Allt-du-som-utovare-behover-veta-om-att-kopa-licens-i-gobraap`
 - Ljuddämpare: **endurodämpare i gott skick eller väl ombyggd mx-dämpare**. Gränser: **max 112 dB vid 2 m** och **95 dB vid 10 m förbifart**. Läs inlägg under *Utvalt* i Facebook-gruppen.
 - **Oreggad mc tillåten.**
 
@@ -83,6 +84,7 @@ En **enhetlig, responsiv ensidssida** (`index.html`) med tydliga ankare i naviga
 - **Steg-för-steg för ny medlem i KMK:** 1) Maila personnummer, e-post och telefonnummer till `sekreterare@kortedalamotorklubb.com` → registrering i IdrottOnline och Cardskipper. 2) Betala medlemsavgift. 3) Aktivera medlemskort i Cardskipper med e-post/telefonnummer. **Befintlig / tidigare medlem:** betala bara avgiften.
 - **Träningsavgifter:** medlem 100 kr/tillfälle eller årsträningskort 600 kr; gäst 150 kr/tillfälle. **Inskrivning och betalning innan körning i anmälningsstugan.**
 - **Krav för att träna:** medlemskap i någon klubb + Svemo-licens. Utan klubb/licens: **ProvaPÅlicens** på Svemo (`https://www.provapasvemo.se/`).
+Alla utövare behöver också köpa licens i **GoBraap** – se Svemo-info: `https://svemo.se/nyheter/Allt-du-som-utovare-behover-veta-om-att-kopa-licens-i-gobraap`.
 - **Gästförare från annan klubb:** välkomna på lördagar 10–15 mot träningsavgift 150 kr/tillfälle (gäller även övriga öppna pass enligt sektionsbeslut).
 - **Dämpare:** endurodämpare i gott skick eller väl ombyggd mx-dämpare, max 112 dB vid 2 m och 95 dB vid 10 m förbifart; oreggad mc tillåten. Hänvisning till inlägg under *Utvalt* i Facebook-gruppen.
 - Årsmärkning ("Avgifter för 2026") och priser lätta att ändra i en separat datafil.
@@ -185,7 +187,7 @@ kmkenduro/
 4. Granska på mobil och desktop innan lansering; verifiera att gamla länkar till endurosidan fortfarande hittar rätt.
 
 ## 8. Indata och öppna frågor (från klubben)
-**Redan bekräftat och inarbetat i planen:** postnummer 418 78, kartlänk, öppettider (tis/tor 16–20 medlemmar, lör 10–15 även gäster, röd dag normalt stängt), "stängd om ingen träningsvärd", minst 2 personer varav en ansvarig, tillfälligt öppet efter sektionsbeslut, licenskrav + ProvaPÅlicens, dämpargränser, oreggad mc tillåten samt träningsavgifter 100/150 kr och årskort 600 kr med inskrivning i anmälningsstugan.
+**Redan bekräftat och inarbetat i planen:** postnummer 418 78, kartlänk, öppettider (tis/tor 16–20 medlemmar, lör 10–15 även gäster, röd dag normalt stängt), "stängd om ingen träningsvärd", minst 2 personer varav en ansvarig, tillfälligt öppet efter sektionsbeslut, licenskrav (ProvaPÅlicens och GoBraap), dämpargränser, oreggad mc tillåten samt träningsavgifter 100/150 kr och årskort 600 kr med inskrivning i anmälningsstugan.
 
 **Kvar att lämna / besluta:**
 - [ ] **Banskiss** (fil: SVG/PNG/PDF) samt kompletterande **vägbeskrivning** till Bulyckebanan (utöver kartlänken).
@@ -208,7 +210,7 @@ kmkenduro/
 ## 10. Definition of done / testplan
 - [ ] Alla efterfrågade avsnitt finns och innehåller verifierade uppgifter; inga kvarvarande platshållare.
 - [ ] Priser och betalning stämmer: medlemsavgift 500/115/750 kr, träning 100 kr/tillfälle eller årskort 600 kr, gäst 150 kr/tillfälle, inskrivning i anmälningsstugan; "så blir du medlem" stämmer.
-- [ ] Licenskrav (klubb + Svemo, ProvaPÅlicens-länk), dämparregler (112 dB/2 m, 95 dB/10 m), oreggad mc tillåten samt "minst 2 personer, varav en ansvarig träningsvärd" finns med.
+- [ ] Licenskrav (klubb + Svemo, ProvaPÅlicens-länk, GoBraap-länk), dämparregler (112 dB/2 m, 95 dB/10 m), oreggad mc tillåten samt "minst 2 personer, varav en ansvarig träningsvärd" finns med.
 - [ ] Adress Bulyckevägen 20, 418 78 Göteborg och kartlänk `https://maps.app.goo.gl/2PUj1GHTc1LSrGPQ8?g_st=ic` fungerar; banskiss och vägbeskrivning visas korrekt även på mobil.
 - [ ] Öppettider (tis/tor 16–20 medlemmar, lör 10–15 även gäster, röd dag normalt stängt) tydligt markerade.
 - [ ] **Kalendern visar "Stängd – ingen träningsvärd uppsatt"** för dagar utan anmälan, och stödjer tillfälligt öppet efter sektionsbeslut.
