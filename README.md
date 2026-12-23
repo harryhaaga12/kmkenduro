@@ -17,7 +17,7 @@ Utan extern datatjänst körs sidan i **demoläge**: anmälningar som träningsv
 1. Repot ligger på `https://github.com/harryhaaga12/kmkenduro`, gren `main`.
 2. I GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
 3. Sidan blir tillgänglig på `https://harryhaaga12.github.io/kmkenduro/`. `.nojekyll` finns redan i repot.
-4. På `kortedalamotorklubb.com` länkas/omdirigeras `sektioner/enduro/index.php` till adressen ovan.
+4. På `kortedalamotorklubb.com` ersätts den befintliga PHP-sidan `sektioner/enduro/index.php` av en länk/omdirigering till adressen ovan.
 
 ## Koppla på kalendern med extern datatjänst (Google Sheet + Apps Script)
 
