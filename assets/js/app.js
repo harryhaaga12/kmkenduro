@@ -8,6 +8,19 @@
   const VECKOKORT = ['Mån', 'Tis', 'Ons', 'Tor', 'Fre', 'Lör', 'Sön'];
   const MANADER = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
 
+  const STANDARD_TAVLINGAR = [
+    {
+      titel: 'Annandagsenduron 2026',
+      datum: '2026-12-26',
+      tid: 'Anmälan på plats 09:30–10:00 • Förarmöte 10:15 • Start ca 10:45',
+      plats: 'Bulyckebanan, Torslanda',
+      beskrivning: 'Traditionsenlig lättsam skojtävling (tidsträning) i decembermörkret. Föranmälan i Facebook-tråden, officiell anmälan på plats. Burgare i depån och den kungliga kasslern till vinnaren.',
+      lank: 'https://harryhaaga12.github.io/kmk2027/',
+      lankText: 'Läs inbjudan och PM',
+      etikett: 'Närmaste tävling'
+    }
+  ];
+
   const state = {
     innehall: { oppettider: [], rodaDagar: [], tillfalligtOppet: [], tavlingar: [], nyheter: [] },
     apiUrl: '',
@@ -483,6 +496,9 @@
     try {
       state.innehall = await fetch('assets/data/innehall.json', { cache: 'no-store' }).then((r) => r.json());
     } catch { /* behåll standardvärden */ }
+    if (!state.innehall.tavlingar || !state.innehall.tavlingar.length) {
+      state.innehall.tavlingar = STANDARD_TAVLINGAR;
+    }
 
     $('lages-meddelande').textContent = state.apiUrl
       ? 'Anmälningar sparas i klubbens kalender via den externa tjänsten.'
