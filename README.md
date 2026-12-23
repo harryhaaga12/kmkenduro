@@ -45,7 +45,7 @@ Utan extern datatjänst körs sidan i **demoläge**: anmälningar som träningsv
 | Priser, öppettider, kontakt, regler | `index.html` (statisk, läsbar utan JS) |
 | Tävlingar, nyheter, röda dagar, tillfälligt öppet | `assets/data/innehall.json` |
 | Extern API-URL | `assets/data/konfiguration.json` |
-| Banskiss | Lägg filen i `assets/images/banskiss.*` och ersätt texten i `#banan` i `index.html` |
+| Banskiss | `assets/images/banskiss.svg` (genererad från KML) och källfilen `assets/data/banskiss.kml` |
 | Logga | `assets/images/logo/kmk-logo.png` (utskuren från klubbens infografik; byt ut mot högupplöst original när det finns) |
 | Infografik | `assets/images/infografik-kordagar.png` (visas i `<details>` under Öppettider; texten på sidan gäller alltid) |
 
