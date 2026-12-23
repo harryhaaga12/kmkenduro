@@ -109,7 +109,7 @@ function doPost(e) {
   try {
     if (!e || !e.postData || !e.postData.contents) return fel('Tom begäran.');
     const f = JSON.parse(e.postData.contents);
-    if (f.honey) return svar({ ok: true }); // honeypot: tyst ignorera
+    if (f.honey) return svar({ ok: true, ignored: true }); // honeypot: tyst ignorera
     if (f.action === 'get') {
       const id = String(f.id || '').trim();
       const kod = String(f.kod || '').trim();

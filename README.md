@@ -24,7 +24,7 @@ Utan extern datatjänst körs sidan i **demoläge**: anmälningar som träningsv
 1. Skapa ett **Google Sheet** med bladet `Anmalningar` och rubrikraden:
    `id | namn | datum | starttid | sluttid | kod_hash | skapad | uppdaterad`
    (bladet skapas automatiskt av skriptet om det saknas).
-2. Öppna **Apps Script** från Sheetet (Extensions → Apps Script), ersätt standardkoden och klistra in [`scripts/gas/Code.gs`](scripts/gas/Code.gs). Lägg även innehållet i [`scripts/gas/appsscript.json`](scripts/gas/appsscript.json) i `appsscript.json` (Manifest → ändra till manifestfil).
+2. Öppna **Apps Script** från Sheetet (Extensions → Apps Script), ersätt standardkoden och klistra in [`scripts/gas/Code.gs`](scripts/gas/Code.gs). Lägg även [`scripts/gas/appsscript.json`](scripts/gas/appsscript.json) som manifestfil.
 3. Under **Project Settings → Script Properties** lägg till `KOD_SALT` med en lång slumpmässig sträng (om den sätts inte skapar skriptet en själv vid första anropet). **Dela aldrig saltet.**
 4. **Deploy → New deployment → Web app**:
    - Execute as: **Me**
