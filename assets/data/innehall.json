@@ -1,0 +1,35 @@
+{
+  "uppdaterad": "2026-12-23",
+  "oppettider": [
+    { "dagar": [2, 4], "start": "16:00", "slut": "20:00", "etikett": "Tisdag & torsdag", "publik": "Medlemmar" },
+    { "dagar": [6], "start": "10:00", "slut": "15:00", "etikett": "Lördag", "publik": "Även gäster från andra klubbar" }
+  ],
+  "rodaDagar": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-06",
+    "2027-04-02",
+    "2027-04-05",
+    "2027-05-01",
+    "2027-05-09",
+    "2027-06-19",
+    "2027-12-24",
+    "2027-12-25",
+    "2027-12-26",
+    "2027-12-31"
+  ],
+  "tillfalligtOppet": [],
+  "tavlingar": [
+    {
+      "titel": "Annandagsenduron 2026",
+      "datum": "2026-12-26",
+      "tid": "Anmälan på plats 09:30–10:00 • Förarmöte 10:15 • Start ca 10:45",
+      "plats": "Bulyckebanan, Torslanda",
+      "beskrivning": "Traditionsenlig lättsam skojtävling (tidsträning) i decembermörkret. Föranmälan i Facebook-tråden, officiell anmälan på plats. Burgare i depån och den kungliga kasslern till vinnaren.",
+      "lank": "https://harryhaaga12.github.io/kmk2027/",
+      "lankText": "Läs inbjudan och PM",
+      "etikett": "Närmaste tävling"
+    }
+  ],
+  "nyheter": []
+}

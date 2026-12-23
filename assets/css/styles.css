@@ -1,0 +1,228 @@
+/* Kortedala MK Enduro – gemensam stil */
+:root {
+  --navy: #102938;
+  --navy-2: #1b3d52;
+  --blue: #2c6a8f;
+  --blue-light: #e8f1f6;
+  --accent: #e04b2a;
+  --accent-dark: #b8381d;
+  --gast: #0e7c66;
+  --gast-bg: #e2f5ef;
+  --bakgrund: #ffffff;
+  --alt: #f3f7f9;
+  --text: #162a36;
+  --muted: #506472;
+  --kant: #d7e2e9;
+  --skugga: 0 8px 30px rgba(16, 41, 56, .08);
+  --radie: 14px;
+  --max: 1120px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; font-family: var(--font); font-size: 16px; line-height: 1.6; color: var(--text); background: var(--bakgrund); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blue); }
+a:hover { color: var(--accent-dark); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .6em; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.25rem); }
+h3 { font-size: 1.15rem; }
+h4 { font-size: 1rem; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+code { background: var(--alt); padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+
+.container { width: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+.hoppa { position: absolute; left: -9999px; top: 0; background: var(--accent); color: #fff; padding: .6rem 1rem; z-index: 100; }
+.hoppa:focus { left: .5rem; top: .5rem; color: #fff; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--accent); margin-bottom: .5rem; }
+.intro { max-width: 68ch; color: var(--muted); margin-bottom: 1.5rem; }
+.muted { color: var(--muted); }
+.small { font-size: .86rem; }
+.oblig { color: var(--accent); }
+.valfritt { color: var(--muted); font-weight: 400; font-size: .85rem; }
+.lank { font-weight: 650; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--kant); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 74px; }
+.brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--navy); }
+.brand img { width: 110px; height: auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-text strong { font-size: 1.02rem; }
+.brand-text small { font-size: .76rem; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.meny { display: flex; align-items: center; gap: .2rem; flex-wrap: wrap; }
+.meny a { color: var(--text); text-decoration: none; font-size: .9rem; font-weight: 600; padding: .5rem .7rem; border-radius: 8px; }
+.meny a:hover { background: var(--blue-light); color: var(--navy); }
+.meny a.meny-cta { background: var(--accent); color: #fff; margin-left: .3rem; }
+.meny a.meny-cta:hover { background: var(--accent-dark); color: #fff; }
+.menyknapp { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 10px; background: none; border: 1px solid var(--kant); border-radius: 10px; cursor: pointer; }
+.menyknapp span { display: block; height: 2px; background: var(--navy); border-radius: 2px; }
+
+/* Hero */
+.hero { background: radial-gradient(circle at 85% 15%, rgba(224,75,42,.28), transparent 42%), linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 65%, #245470 100%); color: #fff; padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.hero .eyebrow { color: #ff9b7d; }
+.hero h1 { max-width: 14ch; }
+.hero .lead { font-size: 1.12rem; color: #dce9f0; max-width: 56ch; }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, .8fr); gap: 2.5rem; align-items: start; }
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.5rem 0; }
+.chip { display: flex; flex-direction: column; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 10px; padding: .55rem .85rem; font-size: .82rem; color: #dce9f0; }
+.chip strong { color: #fff; font-size: .9rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.hero-cards { display: grid; gap: 1rem; }
+.hero-card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2); border-radius: var(--radie); padding: 1.25rem; }
+.hero-card-accent { background: var(--accent); border-color: var(--accent); }
+.card-label { text-transform: uppercase; letter-spacing: .12em; font-size: .74rem; font-weight: 700; opacity: .85; margin-bottom: .35rem; }
+.card-title { font-size: 1.25rem; font-weight: 750; line-height: 1.25; margin-bottom: .35rem; }
+.card-meta { font-size: .9rem; opacity: .9; margin-bottom: .75rem; }
+.card-link { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.card-link:hover { color: #fff; }
+
+/* Knappar */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; font: inherit; font-weight: 700; font-size: .95rem; padding: .75rem 1.25rem; border-radius: 10px; border: 2px solid transparent; cursor: pointer; text-decoration: none; transition: background .15s, transform .1s, border-color .15s; }
+.btn:active { transform: translateY(1px); }
+.btn-sm { padding: .5rem .9rem; font-size: .87rem; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-dark); color: #fff; }
+.btn-outline { background: transparent; border-color: rgba(255,255,255,.65); color: #fff; }
+.btn-outline:hover { background: rgba(255,255,255,.14); color: #fff; }
+.section .btn-outline { border-color: var(--navy); color: var(--navy); }
+.section .btn-outline:hover { background: var(--blue-light); color: var(--navy); }
+.btn-ghost { background: none; color: var(--muted); border-color: transparent; }
+.btn-ghost:hover { color: var(--navy); background: var(--blue-light); }
+.btn-danger { background: #fff; color: #b3261e; border-color: #e4b4b0; }
+.btn-danger:hover { background: #fdecea; color: #8e1b15; }
+.knapp-rad { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* Sektioner & kort */
+.section { padding: clamp(3rem, 6vw, 5rem) 0; }
+.section-alt { background: var(--alt); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.card-stack { display: grid; gap: 1rem; }
+.info-card { background: #fff; border: 1px solid var(--kant); border-radius: var(--radie); padding: 1.4rem 1.5rem; box-shadow: var(--skugga); }
+.section-alt .info-card { box-shadow: none; }
+.info-card-lg { padding: 1.8rem; }
+.info-card h3 { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; color: var(--navy); }
+.prose { max-width: 62ch; }
+.tag { display: inline-block; background: var(--blue-light); color: var(--navy); font-size: .74rem; font-weight: 750; text-transform: uppercase; letter-spacing: .06em; padding: .2rem .6rem; border-radius: 999px; }
+.badge { display: inline-block; font-size: .8rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px; }
+.badge-gast { background: var(--gast-bg); color: var(--gast); }
+
+/* Tabeller */
+.tabell-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--kant); border-radius: var(--radie); }
+.pristabell, .tidstabell { width: 100%; border-collapse: collapse; }
+.pristabell th, .pristabell td, .tidstabell th, .tidstabell td { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid var(--kant); }
+.pristabell tr:last-child th, .pristabell tr:last-child td { border-bottom: 0; }
+.pristabell th, .tidstabell th { font-weight: 650; color: var(--muted); }
+.pristabell td, .tidstabell td:last-child { text-align: right; font-weight: 700; color: var(--navy); }
+.tidstabell thead th { background: var(--navy); color: #fff; font-weight: 650; }
+.tidstabell td:last-child { text-align: left; }
+.tidstabell tr:last-child td { border-bottom: 0; }
+.steg { padding-left: 1.3rem; margin: .7rem 0 0; }
+.steg li { margin-bottom: .6rem; }
+.punktlista { padding-left: 1.2rem; margin: 0; }
+.punktlista li { margin-bottom: .55rem; }
+.varning { margin-top: 1.25rem; padding: 1.25rem 1.4rem; border-radius: var(--radie); background: #fff4ef; border: 1px solid #f5c4b3; border-left: 5px solid var(--accent); }
+.varning h3 { color: var(--accent-dark); }
+.varning-mjuk { padding: .7rem .9rem; background: #fff8e8; border: 1px solid #f0d9a8; border-radius: 8px; font-size: .88rem; margin: 0 0 1rem; }
+.grafik-details { margin-top: 1rem; font-size: .9rem; }
+.grafik-details summary { cursor: pointer; font-weight: 650; color: var(--blue); }
+.grafik-details img { margin: .75rem 0; border: 1px solid var(--kant); border-radius: 10px; max-width: 520px; }
+
+/* Bana / karta */
+.karta-box { background: var(--navy); color: #fff; border-radius: var(--radie); overflow: hidden; display: flex; flex-direction: column; min-height: 320px; }
+.karta-illustration { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem; background: linear-gradient(135deg, #17394d, #225675); font-size: 3rem; }
+.karta-namn { font-size: 1.1rem; font-weight: 750; letter-spacing: .02em; }
+.karta-caption { background: rgba(0,0,0,.18); padding: 1.1rem 1.4rem; }
+.karta-caption p { font-size: .9rem; color: #d3e4ec; margin-top: .35rem; }
+
+/* På gång */
+.kort-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+.tavlingskort { background: #fff; border: 1px solid var(--kant); border-top: 5px solid var(--accent); border-radius: var(--radie); padding: 1.5rem; box-shadow: var(--skugga); }
+.tavlings-datum { font-weight: 700; color: var(--navy); }
+.nyhetslista { margin-top: 1.5rem; }
+
+/* Kalender */
+.kalender-verktyg { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.kalender-nav { display: flex; align-items: center; gap: .6rem; }
+.kalender-nav h3 { margin: 0; min-width: 11rem; text-align: center; color: var(--navy); text-transform: capitalize; }
+.kalender-lage { font-size: .83rem; color: var(--muted); margin: 0; }
+.teckenforklaring { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 0; margin: 0 0 1rem; font-size: .85rem; color: var(--muted); }
+.teckenforklaring li { display: flex; align-items: center; gap: .4rem; }
+.punkt { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.punkt-oppen { background: var(--gast); }
+.punkt-stangd { background: #9aa9b3; }
+.punkt-tavling { background: var(--accent); }
+.punkt-gast { background: #d99b26; }
+.kalender-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.kalender-veckodag { text-align: center; font-size: .76rem; font-weight: 750; text-transform: uppercase; color: var(--muted); padding: .35rem 0; }
+.dag { background: #fff; border: 1px solid var(--kant); border-radius: 10px; padding: .55rem; min-height: 92px; display: flex; flex-direction: column; gap: .25rem; font-size: .78rem; }
+.dag-tom { background: transparent; border-color: transparent; }
+.dag-nummer { font-weight: 750; font-size: .95rem; color: var(--navy); display: flex; align-items: center; justify-content: space-between; }
+.dag-idag { outline: 2px solid var(--accent); outline-offset: -2px; }
+.dag-etikett { font-weight: 700; border-radius: 5px; padding: .1rem .35rem; font-size: .72rem; align-self: flex-start; }
+.etikett-oppen { background: var(--gast-bg); color: var(--gast); }
+.etikett-stangd { background: #eef2f4; color: #647784; }
+.etikett-tavling { background: #ffece6; color: var(--accent-dark); }
+.etikett-gast { background: #fff4dc; color: #8a5d0d; }
+.dag-vard { color: var(--text); overflow-wrap: anywhere; }
+.dag-tid { color: var(--muted); }
+.kommande { margin-top: 1.5rem; background: #fff; border: 1px solid var(--kant); border-radius: var(--radie); padding: 1.25rem 1.5rem; }
+.kommande h3 { color: var(--navy); }
+.kommande-lista { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+.kommande-lista li { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: baseline; padding-bottom: .6rem; border-bottom: 1px solid var(--kant); }
+.kommande-lista li:last-child { border-bottom: 0; padding-bottom: 0; }
+.kommande-datum { font-weight: 750; color: var(--navy); min-width: 11rem; }
+
+/* Formulär */
+.falt { margin-bottom: .9rem; }
+.falt-rad { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.falt label { display: block; font-weight: 650; font-size: .9rem; margin-bottom: .3rem; color: var(--navy); }
+.falt input { width: 100%; font: inherit; font-size: .95rem; padding: .65rem .8rem; border: 1px solid #b8c8d2; border-radius: 9px; background: #fff; color: var(--text); }
+.falt input:focus { border-color: var(--blue); }
+.hjalp { display: block; font-size: .78rem; color: var(--muted); margin-top: .25rem; }
+.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.fel { color: #b3261e; background: #fdecea; border: 1px solid #f0c2bd; border-radius: 8px; padding: .6rem .8rem; font-size: .9rem; }
+.resultat { margin-top: 1rem; padding: 1rem 1.2rem; border-radius: 10px; background: var(--gast-bg); border: 1px solid #b7e3d7; color: #0b5244; font-size: .92rem; }
+.resultat code { background: #fff; color: var(--navy); font-weight: 750; font-size: 1rem; padding: .2rem .5rem; word-break: break-all; }
+.resultat .knapp-rad { margin-top: .75rem; }
+.integritet { margin-top: 1rem; border-top: 1px solid var(--kant); padding-top: .8rem; }
+hr { border: 0; border-top: 1px solid var(--kant); margin: 1.25rem 0; }
+
+/* Sidfot */
+.site-footer { background: var(--navy); color: #d8e6ee; padding: 2.5rem 0 1.5rem; }
+.site-footer a { color: #d8e6ee; }
+.site-footer a:hover { color: #fff; }
+.site-footer img { background: #fff; border-radius: 8px; padding: 4px; width: 100px; margin-bottom: .75rem; }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+.footer-inner p { font-size: .9rem; max-width: 42ch; }
+.footer-lanks { display: flex; flex-direction: column; gap: .4rem; font-size: .9rem; }
+.footer-botten { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.15); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; font-size: .82rem; color: #a8c0cd; }
+
+@media (max-width: 960px) {
+  .menyknapp { display: flex; }
+  .meny { display: none; position: absolute; top: 74px; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--kant); flex-direction: column; align-items: stretch; padding: .75rem 1.25rem 1.25rem; box-shadow: var(--skugga); }
+  .meny.oppna { display: flex; }
+  .meny a { padding: .75rem .6rem; }
+  .meny a.meny-cta { margin: .3rem 0 0; text-align: center; }
+  .hero-inner, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .kalender-grid { gap: 4px; }
+  .dag { min-height: 78px; padding: .4rem; font-size: .72rem; }
+}
+@media (max-width: 560px) {
+  .container { width: min(100% - 1.5rem, var(--max)); }
+  .brand img { width: 92px; }
+  .brand-text small { display: none; }
+  .kalender-grid { gap: 3px; }
+  .dag { min-height: 66px; padding: .3rem; font-size: .66rem; }
+  .dag-nummer { font-size: .82rem; }
+  .dag-etikett { font-size: .62rem; padding: .05rem .2rem; }
+  .dag-tid { display: none; }
+  .falt-rad { grid-template-columns: 1fr; gap: 0; }
+  .tidstabell th, .tidstabell td, .pristabell th, .pristabell td { padding: .6rem .7rem; }
+  .kommande-datum { min-width: 0; }
+}
