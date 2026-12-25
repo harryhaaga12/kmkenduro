@@ -15,7 +15,7 @@
       tid: 'Anmälan på plats 09:30–10:00 • Förarmöte 10:15 • Start ca 10:45',
       plats: 'Bulyckebanan, Torslanda',
       beskrivning: 'Traditionsenlig lättsam skojtävling (tidsträning) i decembermörkret. Föranmälan i Facebook-tråden, officiell anmälan på plats. Burgare i depån och den kungliga kasslern till vinnaren.',
-      lank: 'https://harryhaaga12.github.io/kmk2027/',
+      lank: 'https://harryhaaga12.github.io/kmk_annandagsenduron_2026/',
       lankText: 'Läs inbjudan och PM',
       etikett: 'Närmaste tävling'
     }

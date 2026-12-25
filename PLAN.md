@@ -57,7 +57,7 @@ Alla utövare behöver också köpa licens i **GoBraap** – se Svemo-info: `htt
 - **Kontakter:** `info@kortedalamotorklubb.com`, `sekreterare@kortedalamotorklubb.com`; ordförande Fredrik Broden 0739 028303, kassör Jens Risberg 0705 176494, sekreterare Patrik Kerttu 0730 750636.
 - **Facebookgrupp:** "Kortedala MK Enduro" – `https://www.facebook.com/groups/164188667013955` (banstatus, träningsvärd, inlägg under *Utvalt*).
 - **Sektionsinfo:** Enduro 1 / Enduro 2, klasser (elit, bredd, motion, junior, ungdom, knatte), klubbmästerskap 4–5 deltävlingar/år, knatte- och ungdomsverksamhet, förväntan om slingvård någon gång per år. Kan stängas vid extrem väta och arrangemang.
-- **Närmaste tävling:** Annandagsenduron, `https://harryhaaga12.github.io/kmk2027/` – enligt sidan **26 december 2026**, Bulyckebanan, anmälan på plats 09:30–10:00, förarmöte 10:15, start ca 10:45–11:00, föranmälan via Facebook, `info@kortedalamotorklubb.com`.
+- **Närmaste tävling:** Annandagsenduron, `https://harryhaaga12.github.io/kmk_annandagsenduron_2026/` – enligt sidan **26 december 2026**, Bulyckebanan, anmälan på plats 09:30–10:00, förarmöte 10:15, start ca 10:45–11:00, föranmälan via Facebook, `info@kortedalamotorklubb.com`.
 
 ### 3.3 Kvarvarande att verifiera
 1. Tävlingens årtal: URL:en `kmk2027` visar innehåll för **Annandagsenduron 2026** (26/12). Stämmer datumet, eller avses 2027?
@@ -74,7 +74,7 @@ En **enhetlig, responsiv ensidssida** (`index.html`) med tydliga ankare i naviga
 | `#medlemskap` | Medlemskap i KMK, träningsavgifter, licenskrav och inträde – se detaljlista nedan |
 | `#banan` | Bulyckebanan, Bulyckevägen 20, 418 78 Göteborg: **banskiss** (klubbens fil, med beskrivande alt-text och klickbar förstorning), **vägbeskrivning** + Google Maps-länk `https://maps.app.goo.gl/2PUj1GHTc1LSrGPQ8?g_st=ic`, parkering, varvtid ca 10 min, dämparregler (112 dB/2 m, 95 dB/10 m förbifart), oreggad mc tillåten, stängning vid extrem väta/arrangemang |
 | `#oppettider` | Ordinarie tider: tis/tor 16–20 (medlemmar), lör 10–15 (även gäster), röd dag normalt stängt. Tydlig markering: **banan öppen endast när träningsvärd finns uppsatt, annars stängd**; minst 2 personer på banan varav en ansvarig träningsvärd; tillfälligt öppet efter sektionsbeslut; länk till kalendern och inlägg under *Utvalt* i Facebook-gruppen |
-| `#paga-gang` | "Vad som är på gång": framlyft kort för **Annandagsenduron 26/12 2026** med länk `https://harryhaaga12.github.io/kmk2027/`, föranmälan på Facebook, PM/anmälan på plats; samt lista över kommande tävlingar/KM (lätt att uppdatera) |
+| `#paga-gang` | "Vad som är på gång": framlyft kort för **Annandagsenduron 26/12 2026** med länk `https://harryhaaga12.github.io/kmk_annandagsenduron_2026/`, föranmälan på Facebook, PM/anmälan på plats; samt lista över kommande tävlingar/KM (lätt att uppdatera) |
 | `#kalender` | Dynamisk kalender: dagar med uppsatt träningsvärd visas som **Öppen (namn, tider)**, dagar utan värd som **Stängd – ingen träningsvärd**, röda dagar som stängda, tillfälligt öppna dagar efter sektionsbeslut, samt tävlingar och klubbhändelser. Månadsvy + kommande-händelser-lista, mobilanpassad |
 | `#anmal-vard` | Formulär för träningsvärd + "Ändra/ta bort min anmälan" |
 | `#kontakt` | Endurosektionens kontaktperson (från klubben), `info@kortedalamotorklubb.com`, sekreterare (medlemskap), länk till styrelse/kontakt på huvudsidan, Facebook-gruppen |
@@ -214,7 +214,7 @@ kmkenduro/
 - [ ] Adress Bulyckevägen 20, 418 78 Göteborg och kartlänk `https://maps.app.goo.gl/2PUj1GHTc1LSrGPQ8?g_st=ic` fungerar; banskiss och vägbeskrivning visas korrekt även på mobil.
 - [ ] Öppettider (tis/tor 16–20 medlemmar, lör 10–15 även gäster, röd dag normalt stängt) tydligt markerade.
 - [ ] **Kalendern visar "Stängd – ingen träningsvärd uppsatt"** för dagar utan anmälan, och stödjer tillfälligt öppet efter sektionsbeslut.
-- [ ] Annandagsenduron-kort med korrekt datum och fungerande länk till `https://harryhaaga12.github.io/kmk2027/`.
+- [ ] Annandagsenduron-kort med korrekt datum och fungerande länk till `https://harryhaaga12.github.io/kmk_annandagsenduron_2026/`.
 - [ ] **Anmälan:** skapa post → syns direkt i kalendern med namn/datum/tider; kod visas en gång; dubbelanmälan/ogiltig tid stoppas.
 - [ ] **Ändra:** med rätt kod går det att ändra namn, datum och tider och kalendern uppdateras.
 - [ ] **Ta bort:** med rätt kod tas posten bort och försvinner ur kalendern; fel kod ger felmeddelande och ändrar inget.
