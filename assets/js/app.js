@@ -20,13 +20,13 @@
       etikett: 'Närmaste tävling'
     },
     {
-      titel: 'Endurotävling (Nationaldagen) 2027',
+      titel: 'KMK Väggen Enduro 2027',
       datum: '2027-06-06',
       tid: 'Tid meddelas senare',
       plats: 'Bulyckebanan, Torslanda',
-      beskrivning: 'Planerad tävling på nationaldagen 2027. Datum är preliminärt (6 juni) – mer info kommer.',
-      lank: '',
-      lankText: 'Mer info kommer',
+      beskrivning: 'Planerad tävling på nationaldagen 2027 (preliminärt datum 6 juni). Mer info kommer.',
+      lank: 'https://harryhaaga12.github.io/kmkvaggen2027/',
+      lankText: 'Till tävlingssidan',
       etikett: 'Planerad 2027'
     }
   ];
