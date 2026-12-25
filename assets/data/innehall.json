@@ -1,8 +1,25 @@
 {
   "uppdaterad": "2026-12-23",
   "oppettider": [
-    { "dagar": [2, 4], "start": "16:00", "slut": "20:00", "etikett": "Tisdag & torsdag", "publik": "Medlemmar" },
-    { "dagar": [6], "start": "10:00", "slut": "15:00", "etikett": "Lördag", "publik": "Även gäster från andra klubbar" }
+    {
+      "dagar": [
+        2,
+        4
+      ],
+      "start": "16:00",
+      "slut": "20:00",
+      "etikett": "Tisdag & torsdag",
+      "publik": "Medlemmar"
+    },
+    {
+      "dagar": [
+        6
+      ],
+      "start": "10:00",
+      "slut": "15:00",
+      "etikett": "Lördag",
+      "publik": "Även gäster från andra klubbar"
+    }
   ],
   "rodaDagar": [
     "2026-12-25",
@@ -29,6 +46,16 @@
       "lank": "https://harryhaaga12.github.io/kmk_annandagsenduron_2026/",
       "lankText": "Läs inbjudan och PM",
       "etikett": "Närmaste tävling"
+    },
+    {
+      "titel": "Endurotävling (Nationaldagen) 2027",
+      "datum": "2027-06-06",
+      "tid": "Tid meddelas senare",
+      "plats": "Bulyckebanan, Torslanda",
+      "beskrivning": "Planerad tävling på nationaldagen 2027. Datum är preliminärt (6 juni) – mer info kommer.",
+      "lank": "",
+      "lankText": "Mer info kommer",
+      "etikett": "Planerad 2027"
     }
   ],
   "nyheter": []
