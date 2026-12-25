@@ -7,7 +7,7 @@
 - Arbetskatalog / repo: `/Users/harryhaaga/git/kmkenduro` (`origin: https://github.com/harryhaaga12/kmkenduro.git`, gren `main`).
 - Publicering: **GitHub Pages** på `https://harryhaaga12.github.io/kmkenduro/`.
 - **Omfattning:** Endurosektionens sida + nödvändig länk/omdirigering från `https://www.kortedalamotorklubb.com/sektioner/enduro/index.php`. Övriga sidor på huvudsajten lämnas oförändrade.
-- **Avgränsning:** Allt för detta projekt hör till `kmkenduro`-repot. Repot `kmk2027` (Annandagsendurons tävlingssida) är ett helt separat projekt och berörs inte; tävlingen länkas bara som information under "På gång" enligt beställningen.
+- **Avgränsning:** Allt för detta projekt hör till `kmkenduro`-repot. Repot `kmk_annandagsenduron_2026` (Annandagsendurons tävlingssida, tidigare `kmk2027`) är ett helt separat projekt och berörs inte; tävlingen länkas bara som information under "På gång" enligt beställningen.
 
 ## 2. Beslutade val
 | Beslut | Val | Konsekvens |
@@ -20,7 +20,7 @@
 | Publicering | GitHub Pages / annan deploy | Statiska filer + `.nojekyll`, ev. `CNAME` vid egen domän |
 
 ## 3. Nuläge och faktakällor (kontrollerat 2026-12-23)
-Källa: uppgifter från klubben (detaljerade regler nedan) samt `kortedalamotorklubb.com` (startsida, `sektioner/enduro/index.php`, `kontakt/index.php`, `medlemskap/index.php`, `kalender/index.php`) och `harryhaaga12.github.io/kmk2027/`.
+Källa: uppgifter från klubben (detaljerade regler nedan) samt `kortedalamotorklubb.com` (startsida, `sektioner/enduro/index.php`, `kontakt/index.php`, `medlemskap/index.php`, `kalender/index.php`) och `harryhaaga12.github.io/kmk_annandagsenduron_2026/`.
 
 ### 3.1 Bekräftade regler och uppgifter från klubben (gäller)
 **Plats och hitta hit**
@@ -60,7 +60,7 @@ Alla utövare behöver också köpa licens i **GoBraap** – se Svemo-info: `htt
 - **Närmaste tävling:** Annandagsenduron, `https://harryhaaga12.github.io/kmk_annandagsenduron_2026/` – enligt sidan **26 december 2026**, Bulyckebanan, anmälan på plats 09:30–10:00, förarmöte 10:15, start ca 10:45–11:00, föranmälan via Facebook, `info@kortedalamotorklubb.com`.
 
 ### 3.3 Kvarvarande att verifiera
-1. Tävlingens årtal: URL:en `kmk2027` visar innehåll för **Annandagsenduron 2026** (26/12). Stämmer datumet, eller avses 2027?
+1. Tävlingens årtal: URL:en `kmk_annandagsenduron_2026` visar innehåll för **Annandagsenduron 2026** (26/12). Stämmer datumet, eller avses 2027?
 2. Huvudsajtens kontaktsida anger fortfarande `415 02 Göteborg`; det korrekta postnumret är **418 78** (nämns i avsnitt 8 om vi även vill rätta huvudsajten).
 3. Gamla endurosidan anger 94 dB och 17–20 för tis/tor; nya regler i avsnitt 3.1 ersätter detta helt.
 
@@ -192,7 +192,7 @@ kmkenduro/
 **Kvar att lämna / besluta:**
 - [ ] **Banskiss** (fil: SVG/PNG/PDF) samt kompletterande **vägbeskrivning** till Bulyckebanan (utöver kartlänken).
 - [ ] **Kontaktperson för endurosektionen**: namn, roll, e-post och telefon (samt ev. knatte/ungdomsansvarig).
-- [ ] **Annandagsenduron:** bekräfta datum/årtal (26/12 2026 på `kmk2027`-sidan) och om fler tävlingar/länkar skall listas under "På gång".
+- [ ] **Annandagsenduron:** bekräfta datum/årtal (26/12 2026 på `kmk_annandagsenduron_2026`-sidan) och om fler tävlingar/länkar skall listas under "På gång".
 - [ ] **Extern tjänst:** bekräfta Google Sheets + Apps Script (rekommenderas) eller Supabase, samt vem som äger Google-kontot/har tillgång till sheetet och kan göra Web App-deploy.
 - [ ] **E-post om redigeringskod:** ska formuläret ha ett valfritt e-postfält som skickar koden? (Annars måste användaren spara koden/länken själv.)
 - [ ] **Åtkomst till huvudsajten:** vem kan ändra `sektioner/enduro/index.php` för att länka till nya sidan, och vill ni samtidigt rätta det felaktiga postnumret `415 02` på kontaktsidan till `418 78`?
